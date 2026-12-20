@@ -320,7 +320,59 @@ Inverser la ventilation sans masque expose tout le personnel à la phéromone de
 ## Conséquence
 Au matin, le chapitre rouvre ses portes comme si de rien n'était.
 
-L'HARMONIE SERA RESTAURÉE.`}
+L'HARMONIE SERA RESTAURÉE.`},
+
+ /* ===== KIT SCÉNARIO D'INTRODUCTION — « Le Coup du Chercheur Volatilisé » (nuit du 5 au 6 novembre 2054, avant le grand rituel du 12) =====
+    hidden:true = absent de la liste, de la topologie et de ls tant que le fichier n'a pas été ouvert par son lien direct (QR code) : index.html#f=<id> */
+ {id:"notekessler", hidden:true, dir:"/RENRAKU-BIOASSETS", name:"directive_extraction_marshall.msg", level:0, title:"Directive d'extraction — Dr. Ronald Marshall", kw:["renraku", "kessler", "marshall", "extraction", "htr"], summary:"Note interne Renraku Bio-Assets (Seattle) à l'agent de liaison.", text:`## RENRAKU BIO-ASSETS (SEATTLE) — NOTE INTERNE
+Accès sécurisé — confidentiel corpo
+Destinataire : agent de liaison « Mr. Kessler »
+Objet : Directive d'extraction — Dr. Ronald Marshall
+
+## Remarques contractuelles
+- Le sujet (Dr. R. Marshall) détient des données de recherche prioritaires, développées sous brevet Renraku.
+- Emploi de contractuels indépendants (shadowrunners de seconde zone) recommandé pour maintenir le déni plausible.
+- AVERTISSEMENT DE SÉCURITÉ : le sujet a manifesté des troubles comportementaux sévères et des déviances rituelles au cours des six derniers mois. Ne partagez AUCUNE donnée sur son état mental avec les contractuels.
+- En cas de fuite du sujet ou de compromission biologique du site : élimination du sujet et des contractuels par l'équipe d'intervention HTR Delta.`},
+ {id:"mailmarshall", hidden:true, dir:"/UB-REDMOND", name:"courriel_efface_marshall.msg", level:0, title:"Courriel effacé — Clinique Santé & Harmonie", kw:["marshall", "clinique", "redmond", "gabriel", "padre", "puyallup"], summary:"Extrait récupéré sur le serveur de la clinique des Barrens de Redmond.", text:`## Courriel récupéré — serveur de la clinique Santé & Harmonie (Barrens de Redmond)
+De : Dr. Ronald Marshall
+À : Frère Gabriel — Chapitre #42 (Tacoma)
+Copie : Siège (Boston)
+Date : 4 novembre 2054
+
+Frère Gabriel,
+
+Les sujets que votre Trieur écarte pour faible réceptivité font d'excellents sujets d'essai : le lot de cette semaine est particulièrement docile. Padre, notamment, ne pose aucune question. L'acclimatation des premières chrysalides dans le sous-sol de Puyallup se déroule sans rejet.
+
+Cependant, Renraku commence à se poser des questions sur mes absences et mes commandes de réactifs biologiques. Si une équipe est envoyée pour m'extraire, j'utiliserai leur transport pour amener le couvain de Puyallup jusqu'au chapitre avant le grand rituel du 12 novembre : la Reine l'attend.
+
+L'HARMONIE SERA RESTAURÉE. LA REINE SERA NOURRIE.
+— Dr. Marshall`},
+ {id:"logshack", hidden:true, dir:"/STUFFER-NET", name:"journal_terminal_toilettes.log", level:0, title:"Journal de connexion — Stuffer Shack (terminal des toilettes)", kw:["stuffer", "shack", "taxi", "puyallup", "44b"], summary:"Logs du terminal public : commande de taxi automatisé vers Puyallup.", text:`## Terminal public — Stuffer Shack · nuit du 5 au 6 novembre 2054
+- 02:14:09 — Connexion au terminal public établie.
+- 02:14:12 — Application de transport automatisé activée.
+- 02:14:15 — Commande de taxi automatisé. Destination : « Ancien complexe industriel 44B, Puyallup Barrens ».
+- 02:14:18 — Note utilisateur : « Ouvrir la grille d'accès UB-Net Puyallup / désactiver les brouilleurs d'incubation ».`},
+ {id:"chrysalide", hidden:true, dir:"/UB-CHRYSALIDE", name:"projet_chrysalide_schema.enc", level:0, title:"Projet Chrysalide — schéma médical (crypté)", kw:["chrysalide", "marshall", "hotes", "cocon", "renraku"], summary:"Données biologiques extraites du deck de Marshall.", text:`## Données interceptées — deck du Dr. R. Marshall
+Sujet : physiologie des hôtes métahumains
+
+## Observations
+L'implantation du cocon dans la cavité thoracique exige une hébétude psychologique totale du sujet. Les rassemblements de la Confrérie fournissent le cadre idéal pour distribuer les sédatifs à base de phéromones.
+
+## Rendement
+- Hôte humain ou elfe : gestation de 72 heures.
+- Hôte ork ou troll : résistance physique accrue, idéal pour les Formes Soldats.
+
+## Note personnelle de Marshall
+« Si Renraku m'envoie des mercenaires, ils feront des réceptacles de première classe pour la nouvelle génération. »`},
+ {id:"virements", hidden:true, dir:"/CERTICRED-SEATTLE", name:"releve_compte_marshall.dat", level:0, title:"Relevé — compte personnel R. Marshall (certicred)", kw:["marshall", "virements", "confrerie", "entrepot", "harmon"], summary:"Dons fléchés « Harmonie » et location d'un entrepôt à Puyallup.", text:`## Relevé de compte — R. Marshall
+- 12/09 — Virement : La Confrérie Universelle, don fléché « Harmonie » — 4 000 ¥
+- 29/09 — Virement : La Confrérie Universelle, don fléché « Harmonie » — 6 500 ¥
+- 13/10 — Virement : location entrepôt 44B, Puyallup (nom : « R. Harmon ») — 2 000 ¥
+- 02/11 — Virement : La Confrérie Universelle, don fléché « Harmonie » — 9 000 ¥
+
+## Mentions
+Les dons « fléchés Harmonie » sont gérés directement par la direction du chapitre. Aucun compte rendu public n'est publié.`}
 ];
 const HANDLES = {"Pigeon":["PG","#33ff55"],"Rail":["RL","#ffb000"],"Sœur_Sarah":["SS","#3a8bff"],"Mouse":["MO","#ff7a1a"],"Elena_M":["EM","#3a8bff"],"Anonyme":["??","#4f8a4f"]};
 const THREADS = [
@@ -338,4 +390,4 @@ const THREADS = [
   re:[["Pigeon","Fais gaffe : une GLACE brouilleuse derrière le nœud admin. Tu te fais éjecter."]]}
 ];
 const CATS=[["RUE & RUMEURS",["RUE & RUMEURS"]],["MATRICE & TECH",["MATRICE & TECH"]]];
-const DIRS=["/RTG-SEATTLE","/RTG-GLOBAL","/MATRIX-TECH","/TRIDEO-POP","/SHADOWLAND-BBS","/SAN-01","/ES-02","/SPU-03","/CPU-04","/SPU-05","/ES-06","/SPU-07","/SPU-08","/CPU-09"];
+const DIRS=["/RTG-SEATTLE","/RTG-GLOBAL","/MATRIX-TECH","/TRIDEO-POP","/SHADOWLAND-BBS","/SAN-01","/ES-02","/SPU-03","/CPU-04","/SPU-05","/ES-06","/SPU-07","/SPU-08","/CPU-09","/RENRAKU-BIOASSETS","/UB-REDMOND","/STUFFER-NET","/UB-CHRYSALIDE","/CERTICRED-SEATTLE"];

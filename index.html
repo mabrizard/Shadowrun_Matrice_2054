@@ -376,9 +376,9 @@ function applyConfig(){
 applyConfig();
 
 const LVS=Object.keys(CODES).map(Number);  /* niveaux verrouillés de cette campagne */
-const state = {unlocked:{0:true}, trace:0, cwd:"/", selected:null, pending:null, locked:false};
-try{const s=JSON.parse(localStorage.getItem(CONFIG.storageKey)||"null"); if(s){state.unlocked=Object.assign({0:true},s.unlocked);}}catch(e){}
-function save(){try{localStorage.setItem(CONFIG.storageKey,JSON.stringify({unlocked:state.unlocked}))}catch(e){}}
+const state = {unlocked:{0:true}, seen:{}, trace:0, cwd:"/", selected:null, pending:null, locked:false};
+try{const s=JSON.parse(localStorage.getItem(CONFIG.storageKey)||"null"); if(s){state.unlocked=Object.assign({0:true},s.unlocked);state.seen=Object.assign({},s.seen);}}catch(e){}
+function save(){try{localStorage.setItem(CONFIG.storageKey,JSON.stringify({unlocked:state.unlocked,seen:state.seen}))}catch(e){}}
 
 /* ---------- Images ---------- */
 function placeholder(label){
@@ -442,6 +442,7 @@ const sfxKo=()=>{beep(180,.25,"sawtooth",.08);beep(140,.25,"sawtooth",.08,.28);b
 const SORTED_LVS=[...LVS].sort((a,b)=>a-b);
 const unl_=f=>!!state.unlocked[f.level];
 function visible(f){
+  if(f.hidden&&!state.seen[f.id])return false;  /* fichier caché : n'apparaît qu'après ouverture par son lien direct (QR code) */
   if(CONFIG.hideLocked===false||unl_(f)||f.level===0)return true;
   const i=SORTED_LVS.indexOf(f.level);if(i<0)return true;
   return i===0||!!state.unlocked[SORTED_LVS[i-1]];
@@ -885,7 +886,7 @@ function toast(t){
 /* Remise à zéro MJ : reverrouille tout, trace à 0 (terminal : reset · lien : #reset) */
 function resetAll(){
   try{localStorage.removeItem(CONFIG.storageKey)}catch(e){}
-  state.unlocked={0:true};state.trace=0;state.locked=false;state.selected=null;state.pending=null;
+  state.unlocked={0:true};state.seen={};state.trace=0;state.locked=false;state.selected=null;state.pending=null;
   document.getElementById("lockdown").classList.remove("show");closeModal();
   document.getElementById("ar").classList.remove("reading");
   viewer.className="";document.body.classList.remove("pagelit");
@@ -901,6 +902,7 @@ function handleHash(){
   const m=linkStr().match(/f=([a-z]+)/i);if(!m)return;
   if(m[1].toLowerCase()==="feed"){document.querySelector('.tab[data-mode="feed"]').click();return}
   const f=FILES.find(x=>x.id===m[1].toLowerCase());if(!f)return;
+  if(f.hidden){state.seen[f.id]=true;save();renderList()}
   document.querySelector('.tab[data-mode="ar"]').click();
   state.unlocked[f.level]?showFile(f):openModal(f);
 }
