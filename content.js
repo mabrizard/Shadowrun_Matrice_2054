@@ -90,7 +90,7 @@ Le service d'inspection sanitaire confirme des émanations toxiques persistantes
 - Puget Sound / front de mer : vents froids du Pacifique, brume épaisse, humidité 98 %`},
  {id:"global", dir:"/RTG-GLOBAL", name:"depeches_politiques_2054.txt", level:0, title:"RTG-Global — Politique & diplomatie (2054)", kw:["ucas", "elections", "tir tairngire", "denver", "aztlan", "ghostwalker", "foret-noire", "politique"], summary:"Dépêches politiques : UCAS, Tír Tairngire, Denver, Europe.", text:`## RTG-Global // Dépêches politiques & diplomatie — 2054
 
-## 8 novembre — UCAS / élections anticipées
+## 2 novembre — UCAS / élections anticipées
 Tensions à Washington D.C. : la crise économique et le débat sur le statut des SINless pèsent sur l'administration UCAS. Les instituts de sondage prévoient une campagne électorale particulièrement agitée pour la présidence.
 
 ## 22 septembre — Tír Tairngire / isolationnisme
@@ -170,7 +170,7 @@ Virement certicred ou espèces à l'accueil. Reçu fiscal sur demande (SIN requi
 
 ## Mentions
 Les dons « fléchés Harmonie » sont gérés directement par la direction du chapitre. Aucun compte rendu public n'est publié.`},
- {id:"admission", dir:"/SPU-03", name:"formulaire_admission_sinless.dat", level:0, look:"facade", title:"Dossier d'admission — Vance, Darryl « D-Rail »", kw:["sinless", "admission", "vance", "darryl", "puyallup"], summary:"Registre des volontaires : fiche d'admission d'un SINless.", text:`## UB-SYSTEMS v4.12 — Dossier d'admission & évaluation sanitaire
+ {id:"admission", dir:"/SPU-03", name:"formulaire_admission_sinless.dat", level:1, look:"facade", title:"Dossier d'admission — Vance, Darryl « D-Rail »", kw:["sinless", "admission", "vance", "darryl", "puyallup"], summary:"Registre des volontaires : fiche d'admission d'un SINless.", text:`## UB-SYSTEMS v4.12 — Dossier d'admission & évaluation sanitaire
 Chapitre #42 — Tacoma (Seattle) · Date : 14 octobre 2054
 Sujet : Vance, Darryl « D-Rail » · SINless · Humain, 24 ans · Origine : Puyallup Barrens
 Éditeur du dossier : Sœur Sarah (Services d'accueil)
