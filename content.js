@@ -372,7 +372,27 @@ L'implantation du cocon dans la cavité thoracique exige une hébétude psycholo
 - 02/11 — Virement : La Confrérie Universelle, don fléché « Harmonie » — 9 000 ¥
 
 ## Mentions
-Les dons « fléchés Harmonie » sont gérés directement par la direction du chapitre. Aucun compte rendu public n'est publié.`}
+Les dons « fléchés Harmonie » sont gérés directement par la direction du chapitre. Aucun compte rendu public n'est publié.`},
+ {id:"menu", hidden:true, dir:"/STUFFER-NET", name:"menu_de_la_nuit.txt", level:0, title:"Stuffer Shack® Redmond — Menu de la nuit", kw:["stuffer", "shack", "menu", "nourriture"], summary:"Menu affiché sur le terminal de commande du Stuffer Shack.", text:`## STUFFER SHACK® — REDMOND BARRENS — MENU DE LA NUIT
+« Vos envies synthétiques 24/7 — même sous les tirs de couverture ! »
+
+Légende : [VÉGÉ] sans viande ni poisson · [VIANDE] servi à part
+
+## À grignoter
+- Mini-Soyburgers « El Macho » — petits burgers, steak au choix (viande ou végé au soja), sauce barbecue fumée. [VÉGÉ] [VIANDE]
+- Aztech Fiery Nachos & Queso Melt — chips de maïs, sauce « fromage » fondue au piment de qualité militaire. [VÉGÉ]
+- Plaques « Synth-Veggie » au Frais — galettes carottes-courgettes nappées de fromage frais. Le pain du futur : à garnir à volonté. [VÉGÉ]
+
+## La plancha
+- Grill Néon des Barrens — poivrons, aubergines et courgettes grillés, laqués de sauce teriyaki « Néon Redmond ». [VÉGÉ]
+- Hampe « Vraie Viande » — de la vraie, garantie sans soja. Un luxe rare dans les Barrens. [VIANDE]
+
+## Douceurs
+- Briochettes « Cloud-9 » — petites brioches au chocolat, douces comme des nuages. Aucun nuage de pollution inclus. [VÉGÉ]
+- Gummy Critters « Chenilles Acidulées » — bonbons gélifiés acidulés. À partager, ou pas. [VÉGÉ]
+
+« Merci de faire vos achats au Stuffer Shack. Revenez en vie ! »
+Stuffer Shack est une filiale officielle d'Aztechnology Corporation. Ne pas jeter sur la voie publique (amende : 50 ¥).`}
 ];
 const HANDLES = {"Pigeon":["PG","#33ff55"],"Rail":["RL","#ffb000"],"Sœur_Sarah":["SS","#3a8bff"],"Mouse":["MO","#ff7a1a"],"Elena_M":["EM","#3a8bff"],"Anonyme":["??","#4f8a4f"]};
 const THREADS = [
